@@ -47,9 +47,8 @@ The work mainly focuses on **NumPy, Pandas, Data Cleaning, EDA, and Preprocessin
 - Practical usage of **Pandas** for grouping, filtering, and cleaning data.  
 - Handling **missing values** and **outliers** in datasets.  
 - Applying **Label Encoding & Scaling** for ML preprocessing.  
-- Basics of **EDA** with visualization (matplotlib, seaborn).  
-- Importance of **train-test split** for ML workflows.  
-- Gained confidence in writing **Python + Data Science code** in a Jupyter Notebook format.  
+- Basics of **EDA** with visualization (matplotlib).  
+- Importance of **train-test split** for ML workflows.   
 
 ---
 
